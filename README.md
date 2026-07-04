@@ -3,7 +3,9 @@
 
 ---
 
-<img align="right" alt="devops" width="380" src="https://media.giphy.com/media/13CoXDiaCcCoyk/giphy.gif" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F2937,100:0EA5E9&height=4&width=800" />
+</p>
 
 ## 🧑‍💻 About Me
 I'm a **DevOps Engineer** with hands-on experience building CI/CD pipelines, managing containerized workloads, and automating cloud infrastructure on **AWS**.
@@ -60,11 +62,8 @@ Ram Krishna Dharmarth Foundation University, Bhopal, Madhya Pradesh — *June 20
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rahulgupta-25&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Rahul's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulgupta-25&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
+  <img src="https://img.shields.io/github/followers/rahulgupta-25?label=Followers&style=for-the-badge&color=0EA5E9" />
+  <img src="https://img.shields.io/github/stars/rahulgupta-25?label=Stars&style=for-the-badge&color=0EA5E9" />
 </p>
 
 ---
